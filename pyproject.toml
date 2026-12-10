@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gestao-odontologica"
+version = "1.0.0"
+description = "Sistema de gestão odontológica com Streamlit e MySQL"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit==1.68.0",
+    "pandas",
+    "sqlalchemy",
+    "pymysql",
+    "openpyxl",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
